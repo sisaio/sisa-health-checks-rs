@@ -71,7 +71,7 @@ tower = { version = "0.5.2", default-features = false }
 
 # The gRPC health service: the router it is mounted on, which serves gRPC, gRPC-Web and Connect
 # clients, and the `grpc.health.v1.Health` protocol. No client is turned on.
-connectrpc = { version = "0.9.1", default-features = false }
+connectrpc = { version = "0.10.0", default-features = false }
 connectrpc-health = { version = "0.9.0", default-features = false }
 
 # The clients the dependency checks run on, without default features no check uses.
