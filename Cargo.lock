@@ -509,6 +509,33 @@ dependencies = [
  "base64 0.22.1",
  "buffa",
  "bytes",
+ "futures",
+ "http",
+ "http-body",
+ "http-body-util",
+ "percent-encoding",
+ "pin-project",
+ "serde",
+ "serde_json",
+ "sync_wrapper",
+ "thiserror",
+ "tokio",
+ "tokio-util",
+ "tower",
+ "tracing",
+ "wasm-bindgen-futures",
+]
+
+[[package]]
+name = "connectrpc"
+version = "0.10.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "179d899e8b2aa52194add45e0b7e66d6e47dfd46f56233c37b1b5770876cbf1e"
+dependencies = [
+ "async-trait",
+ "base64 0.22.1",
+ "buffa",
+ "bytes",
  "flate2",
  "futures",
  "http",
@@ -534,12 +561,12 @@ dependencies = [
 
 [[package]]
 name = "connectrpc-health"
-version = "0.9.0"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d20fc0ce78972ca7473b961953a8d57f5fd5943b184c65c971a96305f28bbebb"
+checksum = "b2566c8fccd738038b8ce6f14e24be556c03e5c89821ecd54f20867b80286298"
 dependencies = [
  "buffa",
- "connectrpc",
+ "connectrpc 0.10.0",
  "futures",
  "http-body",
  "serde",
@@ -2913,7 +2940,7 @@ name = "sisa-health-checks-grpc"
 version = "0.0.1"
 dependencies = [
  "axum",
- "connectrpc",
+ "connectrpc 0.9.1",
  "connectrpc-health",
  "serde_json",
  "sisa-health-checks-core",
